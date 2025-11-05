@@ -1,0 +1,13 @@
+#Write a program to manage a list of student names and display them
+#in alphabetical order
+def manage_stud():
+    n=int(input("Enter the number of students"))
+    stud_list=[]
+    for i in range (n):
+        name=(input("Enter the name of student"))
+        stud_list.append(name) 
+    stud_list.sort()
+    print('Student list in alphabetical order:') 
+    for name in stud_list:
+        print(name)
+manage_stud()    
